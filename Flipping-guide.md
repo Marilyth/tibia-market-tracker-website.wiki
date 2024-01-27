@@ -20,12 +20,14 @@ In the market tracker's search menu, you have the option to specify multiple fil
 ## Sort by profit
 Once you have your ranges set up, you can search the market. Per default, you will start out seeing only the "Sell price" and "Buy price" of items.
 However, there are many other options available. I recommend adding a "Profit" column and just sorting it descendingly.
+
 ![NewData](https://github.com/Marilyth/tibia-market-tracker-website/assets/19623152/e5ca2b3e-5f13-4dcf-b0c0-be6c0b2043d3)
 
 Once available, you can browser through candidates for your flip.
 
 ## I am being overbid!
 Keep an eye out for the ratio between how often an item is sold/bought, and how many traders there are.
+
 ![image](https://github.com/Marilyth/tibia-market-tracker-website/assets/19623152/0de308b9-a30e-4308-8b7b-2c176f5c87f9)
 
 If your item has more traders than sales per day, this is a very competitive item, and you are less likely to make a deal.
